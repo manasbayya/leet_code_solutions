@@ -43,6 +43,7 @@
 | [0217-contains-duplicate](https://github.com/manasbayya/leet_code_solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0303-range-sum-query-immutable](https://github.com/manasbayya/leet_code_solutions/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0704-binary-search](https://github.com/manasbayya/leet_code_solutions/tree/main/0704-binary-search/) | Easy |
+| [1207-unique-number-of-occurrences](https://github.com/manasbayya/leet_code_solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/manasbayya/leet_code_solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/manasbayya/leet_code_solutions/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1470-shuffle-the-array](https://github.com/manasbayya/leet_code_solutions/tree/main/1470-shuffle-the-array/) | Easy |
@@ -68,6 +69,7 @@
 | [0001-two-sum](https://github.com/manasbayya/leet_code_solutions/tree/main/0001-two-sum/) | Easy |
 | [0217-contains-duplicate](https://github.com/manasbayya/leet_code_solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/manasbayya/leet_code_solutions/tree/main/0242-valid-anagram/) | Easy |
+| [1207-unique-number-of-occurrences](https://github.com/manasbayya/leet_code_solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/manasbayya/leet_code_solutions/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/manasbayya/leet_code_solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 ## Sorting
