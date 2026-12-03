@@ -55,6 +55,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/manasbayya/leet_code_solutions/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/manasbayya/leet_code_solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/manasbayya/leet_code_solutions/tree/main/1672-richest-customer-wealth/) | Easy |
+| [1748-sum-of-unique-elements](https://github.com/manasbayya/leet_code_solutions/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/manasbayya/leet_code_solutions/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/manasbayya/leet_code_solutions/tree/main/1929-concatenation-of-array/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/manasbayya/leet_code_solutions/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
@@ -80,6 +81,7 @@
 | [1207-unique-number-of-occurrences](https://github.com/manasbayya/leet_code_solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/manasbayya/leet_code_solutions/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/manasbayya/leet_code_solutions/tree/main/1512-number-of-good-pairs/) | Easy |
+| [1748-sum-of-unique-elements](https://github.com/manasbayya/leet_code_solutions/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/manasbayya/leet_code_solutions/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/manasbayya/leet_code_solutions/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 ## Sorting
@@ -120,6 +122,7 @@
 | ------- | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/manasbayya/leet_code_solutions/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/manasbayya/leet_code_solutions/tree/main/1512-number-of-good-pairs/) | Easy |
+| [1748-sum-of-unique-elements](https://github.com/manasbayya/leet_code_solutions/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/manasbayya/leet_code_solutions/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
