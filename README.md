@@ -36,6 +36,7 @@
 | [1832-check-if-the-sentence-is-pangram](https://github.com/manasbayya/leet_code_solutions/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/manasbayya/leet_code_solutions/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/manasbayya/leet_code_solutions/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
+| [2418-sort-the-people](https://github.com/manasbayya/leet_code_solutions/tree/main/2418-sort-the-people/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -59,6 +60,7 @@
 | [1920-build-array-from-permutation](https://github.com/manasbayya/leet_code_solutions/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/manasbayya/leet_code_solutions/tree/main/1929-concatenation-of-array/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/manasbayya/leet_code_solutions/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
+| [2418-sort-the-people](https://github.com/manasbayya/leet_code_solutions/tree/main/2418-sort-the-people/) | Easy |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/manasbayya/leet_code_solutions/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -84,6 +86,7 @@
 | [1748-sum-of-unique-elements](https://github.com/manasbayya/leet_code_solutions/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/manasbayya/leet_code_solutions/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/manasbayya/leet_code_solutions/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
+| [2418-sort-the-people](https://github.com/manasbayya/leet_code_solutions/tree/main/2418-sort-the-people/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -91,6 +94,7 @@
 | [0242-valid-anagram](https://github.com/manasbayya/leet_code_solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/manasbayya/leet_code_solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/manasbayya/leet_code_solutions/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+| [2418-sort-the-people](https://github.com/manasbayya/leet_code_solutions/tree/main/2418-sort-the-people/) | Easy |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/manasbayya/leet_code_solutions/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Design
 | Problem Name | Difficulty |
