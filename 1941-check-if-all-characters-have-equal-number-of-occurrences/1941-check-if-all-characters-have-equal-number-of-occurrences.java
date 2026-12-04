@@ -10,12 +10,22 @@ class Solution {
                 map.put(c,1);
             }
         }
-        for(int i = 1; i < s.length(); i++){
+        int target = map.get(s.charAt(0));
+        for(int count : map.values()){
+            if(count !=target){
+                return false;
+            }
+
+        }
+        return true;
+
+
+        /*for(int i = 1; i < s.length(); i++){
             if(!map.get(s.charAt(0)).equals(map.get(s.charAt(i)))){
                 return false;
             }
         }
 
-        return true;
+        return true;*/
     }
 }
