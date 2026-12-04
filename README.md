@@ -25,6 +25,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/manasbayya/leet_code_solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0344-reverse-string](https://github.com/manasbayya/leet_code_solutions/tree/main/0344-reverse-string/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/manasbayya/leet_code_solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/manasbayya/leet_code_solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -37,6 +38,7 @@
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/manasbayya/leet_code_solutions/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/manasbayya/leet_code_solutions/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2418-sort-the-people](https://github.com/manasbayya/leet_code_solutions/tree/main/2418-sort-the-people/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/manasbayya/leet_code_solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
