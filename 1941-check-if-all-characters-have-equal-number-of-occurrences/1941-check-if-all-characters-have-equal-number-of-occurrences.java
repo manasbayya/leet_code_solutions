@@ -10,23 +10,24 @@ class Solution {
                 map.put(c,1);
             }
         }
-        /*int target = map.get(s.charAt(0));
+        //by default==8ms
+        int target = map.get(s.charAt(0));
         for(int count : map.values()){
             if(count !=target){
                 return false;
             }
 
         }
-        return true;*/
+        return true;
 
 
-        
+       /* //my thougth 17ms
         for(int i = 1; i < s.length(); i++){
             if(!map.get(s.charAt(0)).equals(map.get(s.charAt(i)))){
                 return false;
             }
         }
 
-        return true;
+        return true;*/
     }
 }
