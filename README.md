@@ -39,6 +39,7 @@
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/manasbayya/leet_code_solutions/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/manasbayya/leet_code_solutions/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2418-sort-the-people](https://github.com/manasbayya/leet_code_solutions/tree/main/2418-sort-the-people/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/manasbayya/leet_code_solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/manasbayya/leet_code_solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Array
 | Problem Name | Difficulty |
@@ -121,6 +122,7 @@
 | [1920-build-array-from-permutation](https://github.com/manasbayya/leet_code_solutions/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/manasbayya/leet_code_solutions/tree/main/1929-concatenation-of-array/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/manasbayya/leet_code_solutions/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/manasbayya/leet_code_solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Interactive
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -187,4 +189,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/manasbayya/leet_code_solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/manasbayya/leet_code_solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 <!---LeetCode Topics End-->
