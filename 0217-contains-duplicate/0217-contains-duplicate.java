@@ -9,55 +9,7 @@ class Solution {
                 seen.add(n);
             }
         }
-        return false;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-        /*HashMap<Integer,Integer>map = new HashMap<>();
-
-        for(int n : nums){
-            map.put(n,map.getOrDefault(n, 0) + 1);
-        }
-        if(map.containsValue() == 2){
-            return true;
-        }
-        return false;*/
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-        /*HashSet<Integer>set = new HashSet<>();
-        for(int n : nums){
-            set.add(n);
-        }
-
-        if(set.equals(nums)){
-            return false;
-        }
-        return true;*/
-        
+        return false;      
         
     }
 }
