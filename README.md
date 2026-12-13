@@ -50,6 +50,7 @@
 | [0035-search-insert-position](https://github.com/manasbayya/leet_code_solutions/tree/main/0035-search-insert-position/) | Easy |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/manasbayya/leet_code_solutions/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/manasbayya/leet_code_solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0169-majority-element](https://github.com/manasbayya/leet_code_solutions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/manasbayya/leet_code_solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0303-range-sum-query-immutable](https://github.com/manasbayya/leet_code_solutions/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/manasbayya/leet_code_solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
@@ -81,6 +82,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/manasbayya/leet_code_solutions/tree/main/0001-two-sum/) | Easy |
+| [0169-majority-element](https://github.com/manasbayya/leet_code_solutions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/manasbayya/leet_code_solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/manasbayya/leet_code_solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/manasbayya/leet_code_solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
@@ -97,6 +99,7 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/manasbayya/leet_code_solutions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/manasbayya/leet_code_solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/manasbayya/leet_code_solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/manasbayya/leet_code_solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
@@ -132,6 +135,7 @@
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/manasbayya/leet_code_solutions/tree/main/0169-majority-element/) | Easy |
 | [0383-ransom-note](https://github.com/manasbayya/leet_code_solutions/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/manasbayya/leet_code_solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/manasbayya/leet_code_solutions/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
@@ -196,4 +200,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/manasbayya/leet_code_solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/manasbayya/leet_code_solutions/tree/main/0169-majority-element/) | Easy |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/manasbayya/leet_code_solutions/tree/main/0169-majority-element/) | Easy |
 <!---LeetCode Topics End-->
